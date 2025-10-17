@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato</title>
+    <link rel="stylesheet" href="index.css">
+    <script src="index.js" defer></script> <!-- Carrega JS após o HTML -->
+</head>
+
+<body>
+    <div class="container">
+    <nav>
+        <ul>
+            <!-- Menu de navegação principal -->
+            <li><a href="Sobre.html">Sobre mim</a></li>
+            <li><a href="Formacao.html">Formação</a></li>
+            <li><a href="Portfolio.html">Portfólio</a></li>
+            <li><a href="Contato.html">Contato</a></li>
+        </ul>
+    </nav>
+  </div><br><br><br><br><br>
+  <!-- Texto de introdução da página de contato -->
+  <h2 class="center">Estou sempre aberto a novas oportunidades, ideias e colaborações!
+Se você tiver alguma dúvida, sugestão ou quiser conversar sobre projetos,
+sinta-se à vontade para enviar uma mensagem usando o formulário abaixo.
+Respondo o mais rápido possível e ficarei feliz em ouvir você.</h2>
+  <div class="contact-wrapper">
+    <div class="contact-box">
+    <h2>Contate-me</h2>
+    <form id="contact-form">
+      <!-- Campos do formulário -->
+      <input type="text" id="name" placeholder="Seu nome" required>
+      <input type="email" id="email" placeholder="Seu e-mail" required>
+      <textarea id="message" placeholder="Sua mensagem" required></textarea>
+      <button type="submit">Enviar</button>
+      <!-- Mensagem de confirmação ou erro -->
+      <p id="form-message" style="color: green; margin-top: 15px; display: none;"></p>
+
+    </form>
+    </div>
+  </div>
+</body>
+</html>
